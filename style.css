@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5;
+    color: #660033;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(90deg, #ff99cc, #ff66b3);
+    text-align: center;
+    padding: 30px 10px;
+    box-shadow: 0 4px 10px rgba(102,0,51,0.5);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+    color: #fff;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    color: #ffe6f0;
+}
+
+nav {
+    background-color: #ff66b3;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav a {
+    color: #fff0f5;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffcccc;
+}
+
+section {
+    padding: 30px 20px;
+    width: 85%;
+    margin: 20px auto;
+    background-color: #ffe6f2;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255, 102, 179, 0.3);
+}
+
+section h2 {
+    color: #ff3399;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #ff66b3;
+    padding-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+.img-container {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.img-container img {
+    max-width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 102, 179, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.img-container img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 25px rgba(255, 51, 153, 0.5);
+}
+
+footer {
+    background-color: #ff66b3;
+    text-align: center;
+    padding: 15px;
+    color: #fff0f5;
+    font-size: 0.9em;
+    border-top: 1px solid #ff3399;
+}
+
+.con-imagen {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
+    padding-bottom: 40px;
+}
+
+.con-imagen .texto {
+    flex: 2 1 100px;
+}
+
+.con-imagen .img-lado {
+    flex: 1 1 100px;
+    text-align: center;
+}
+
+.img-container-subtitulo {
+    text-align: center;
+    margin-top: 15px;
+    min-height: 100px;
+    background-color: #ffd6eb;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 102, 179, 0.2);
+}
+
+.con-imagen.left {
+    flex-direction: row-reverse;
+}
+
+.con-imagen.right {
+    flex-direction: row;
+}
+
+.con-imagen.bottom {
+    flex-direction: column;
+}
